@@ -2,7 +2,7 @@
 """Build /privacy-policy/, /contact/, /terms/ from about/ chrome; add footer legal links + AdSense head script sitewide."""
 import os, re, glob
 B = os.path.dirname(os.path.abspath(__file__))
-ADS = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>'
+ADS = '<meta name="google-adsense-account" content="ca-pub-9332749804326149"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>'
 EMAIL = 'David@mindfulmarketingagency.net'
 tpl = open(os.path.join(B, 'about/index.html'), encoding='utf-8').read()
 head, rest = tpl.split('<main>', 1)
