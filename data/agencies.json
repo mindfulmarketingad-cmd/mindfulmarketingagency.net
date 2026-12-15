@@ -18334,5 +18334,29 @@
     "description": "Clients in Marietta, GA turn to ads marketing group for advertising agency, business management consultant, graphic designer, and internet marketing service. The business holds a 4.4-star rating on Google from 7 reviews.",
     "place_id": "ChIJD9fGSSY-9YgRRDKKzVTUgw8",
     "featured": false
+  },
+  {
+    "name": "Byte Of Peach",
+    "slug": "byte-of-peach",
+    "state_code": "GA",
+    "category": "Web Design Agencies",
+    "category_slug": "web-design-agencies",
+    "subtypes": [],
+    "city": "Cumming",
+    "city_slug": "cumming",
+    "address": "",
+    "phone": "+1 706-768-2357",
+    "website": "https://byteofpeach.com/",
+    "rating": null,
+    "reviews_count": null,
+    "reviews_per_score": null,
+    "hours": null,
+    "photo": "",
+    "logo": "",
+    "photos_count": null,
+    "business_status": "",
+    "description": "Byte Of Peach is a web design agency based in Cumming, GA that builds websites for small businesses across North Georgia.",
+    "place_id": "",
+    "featured": false
   }
 ]
