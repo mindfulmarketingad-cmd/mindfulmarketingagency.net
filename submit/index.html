@@ -201,10 +201,13 @@
   <script src="/script.js?v=b6ed7411f3"></script>
   <script src="/directory.js?v=c8f332b570"></script>
   <script>
-    document.addEventListener('DOMContentLoaded', () => {
+    document.addEventListener('DOMContentLoaded', async () => {
       const citySelect = document.getElementById('city');
       const categorySelect = document.getElementById('category');
-      (GAMDirectory.CITIES || []).forEach(c => {
+      // Every city that has a directory page (derived from data/agencies.json),
+      // not just the hardcoded fallback list.
+      const cities = (await GAMDirectory.getCities()).slice().sort((a, b) => a.name.localeCompare(b.name));
+      cities.forEach(c => {
         const opt = document.createElement('option');
         opt.value = c.name; opt.textContent = c.name;
         citySelect.appendChild(opt);
