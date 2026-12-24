@@ -93,3 +93,13 @@ document.querySelectorAll('img.listing-cover, img.listing-logo').forEach((img) =
   const drop = () => img.remove();
   if (img.complete && img.naturalWidth === 0) drop(); else img.addEventListener('error', drop);
 });
+
+// Sitewide consultation widget (every page already loads script.js)
+(function () {
+  if (document.querySelector('script[data-mm-consult]')) return;
+  const s = document.createElement('script');
+  s.src = '/consult-widget.js';
+  s.defer = true;
+  s.setAttribute('data-mm-consult', '1');
+  document.body.appendChild(s);
+})();
