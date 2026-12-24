@@ -251,7 +251,7 @@ def niche_page_html(niche_slug, niche_name, niche_singular, kind, genuine, other
         ),
         (
             "How do I get my agency listed here?",
-            'Add your agency to the directory for free at <a href="/submit/">mindfulmarketingagency.net/submit/</a> — submissions are reviewed before going live.'
+            'List your agency for $0.99/mo (billed annually at $11.88/year) at <a href="/submit/">mindfulmarketingagency.net/submit/</a>. Submit your details, then complete secure Stripe checkout. You can list multiple brands at once.'
         ),
     ]
     faq_html = "".join(
@@ -328,8 +328,8 @@ def niche_page_html(niche_slug, niche_name, niche_singular, kind, genuine, other
     <section class="section">
       <div class="claim-banner">
         <h2>Run {article_for(niche_singular)} {esc(niche_singular)} in {esc(city_name)}?</h2>
-        <p>Add your agency to the directory for free — it takes less than five minutes.</p>
-        <a class="btn btn-primary btn-lg" href="/submit/">Add your agency</a>
+        <p>Get listed for <span class="listing-price">$0.99/mo (billed annually at $11.88/year)</span>. Live profile, city and category placement, and a backlink to your website. List multiple brands at checkout.</p>
+        <a class="btn btn-primary btn-lg" href="/submit/">Get Listed — $0.99/mo</a>
       </div>
     </section>
   </main>
@@ -429,7 +429,7 @@ def exact_niche_page_html(niche_slug, niche_name, niche_singular, agencies, city
         ),
         (
             "How do I get my agency listed here?",
-            'Add your agency to the directory for free at <a href="/submit/">mindfulmarketingagency.net/submit/</a> — submissions are reviewed before going live.'
+            'List your agency for $0.99/mo (billed annually at $11.88/year) at <a href="/submit/">mindfulmarketingagency.net/submit/</a>. Submit your details, then complete secure Stripe checkout. You can list multiple brands at once.'
         ),
     ]
     faq_html = "".join(
@@ -504,8 +504,8 @@ def exact_niche_page_html(niche_slug, niche_name, niche_singular, agencies, city
     <section class="section">
       <div class="claim-banner">
         <h2>Run {article_for(niche_singular)} {esc(niche_singular)} in {esc(city_name)}?</h2>
-        <p>Add your agency to the directory for free — it takes less than five minutes.</p>
-        <a class="btn btn-primary btn-lg" href="/submit/">Add your agency</a>
+        <p>Get listed for <span class="listing-price">$0.99/mo (billed annually at $11.88/year)</span>. Live profile, city and category placement, and a backlink to your website. List multiple brands at checkout.</p>
+        <a class="btn btn-primary btn-lg" href="/submit/">Get Listed — $0.99/mo</a>
       </div>
     </section>
   </main>
