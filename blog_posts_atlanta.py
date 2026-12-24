@@ -117,10 +117,23 @@ ATLANTA_POSTS = [
     {
         "slug": "digital-marketing-atlanta-small-business-guide",
         "title": "Digital Marketing in Atlanta: A Practical Guide for Small Businesses",
+        "seo_title": "Atlanta Small Business Digital Marketing Guide (2026) | Mindful Marketing",
         "category": "Atlanta",
         "read_minutes": 10,
         "date": "2026-11-01",
-        "description": "How Atlanta small businesses should approach digital marketing in 2026: local search, Google Business Profile, ads, social, and how to pick (or skip) an Atlanta digital marketing agency.",
+        "description": "Atlanta small business owners: get found with Google Business Profile, local SEO, ads, and social. Month-to-month help from $249/mo. No contracts.",
+        "mid_cta_after": "Step 4: Publish Content That Answers Local Questions",
+        "mid_cta_html": """
+            <aside class="own-cta" style="margin:2.4rem 0;" aria-label="Work with Mindful Marketing">
+              <p class="eyebrow">Mindful Marketing · Atlanta</p>
+              <h3 style="margin:0 0 .5rem;">Want this handled for you?</h3>
+              <p style="margin:0 0 1rem;">Transparent month-to-month plans from $249/mo, with no contracts. See our Atlanta digital marketing services or pick a monthly plan.</p>
+              <div class="hero-ctas" style="justify-content:flex-start;margin:0;">
+                <a class="btn btn-primary" href="/digital-marketing/">Atlanta digital marketing</a>
+                <a class="btn btn-ghost" href="/monthly-plans/">Monthly plans from $249/mo</a>
+              </div>
+            </aside>
+        """,
         "excerpt": "Atlanta is a metro of distinct neighborhoods and suburbs, and digital marketing works best when it respects that. Here's the order of operations we recommend for local businesses.",
         "intro": """
           <p>Atlanta is not one market. A customer in Buckhead, a customer in Decatur, and a customer in Marietta
