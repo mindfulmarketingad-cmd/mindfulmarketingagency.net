@@ -389,8 +389,8 @@ img { max-width: 100%; display: block; }
 .form-success .listing-checkout { margin-top: 1.4rem; display: flex; flex-direction: column; align-items: center; gap: .7rem; }
 .form-success .listing-checkout .pay-note { color: var(--muted); }
 .form-error { display: none; background: #FEF2F2; border: 1px solid #FCA5A5; border-radius: 10px; padding: .9rem 1.1rem; color: #B91C1C; font-size: .93rem; margin-top: .8rem; }
-.form-check { display: flex; align-items: flex-start; gap: .65rem; font-weight: 500; font-size: .92rem; color: var(--ink); cursor: pointer; }
-.form-check input { width: 1.05rem; height: 1.05rem; margin-top: .15rem; accent-color: var(--blue); flex-shrink: 0; }
+.form-check { display: flex; align-items: flex-start; gap: .65rem; font-weight: 500; font-size: .92rem; color: var(--ink); cursor: pointer; max-width: 100%; }
+.form-check span, .form-check { overflow-wrap: anywhere; }
 .form-hint { font-size: .82rem; color: var(--muted); margin: .15rem 0 0; }
 
 /* Directory listing offer (submit page) */
@@ -1020,6 +1020,17 @@ img, video { max-width: 100%; height: auto; }
 .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .form-group { min-width: 0; }
 .form-group input, .form-group select, .form-group textarea { width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; }
+.form-group input[type="checkbox"],
+.form-check input[type="checkbox"] {
+  width: 1.05rem;
+  height: 1.05rem;
+  max-width: 1.05rem;
+  min-width: 1.05rem;
+  padding: 0;
+  margin: .15rem 0 0;
+  flex: 0 0 1.05rem;
+  accent-color: var(--blue);
+}
 @media (max-width: 640px) { .form-grid { grid-template-columns: minmax(0, 1fr); } }
 .footer-contact a, .footer-brand a { overflow-wrap: anywhere; }
 
