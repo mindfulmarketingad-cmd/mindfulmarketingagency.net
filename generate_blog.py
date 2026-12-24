@@ -1061,10 +1061,12 @@ def toc_html(sections):
     return f'<nav class="toc" aria-label="Table of contents"><p class="toc-title">On this page</p><ol>{items}</ol></nav>'
 
 
-def sections_html(sections):
+def sections_html(sections, mid_cta_html="", mid_cta_after=None):
     out = []
     for heading, body in sections:
         out.append(f'<h2 id="{slugify(heading)}">{esc(heading)}</h2>{body}')
+        if mid_cta_after and heading == mid_cta_after and mid_cta_html:
+            out.append(mid_cta_html)
     return "".join(out)
 
 
@@ -1119,13 +1121,17 @@ def blog_post_html(post):
     schema_html = "".join(f'<script type="application/ld+json">{json.dumps(s)}</script>' for s in schemas)
 
     cta = post.get("cta") or {}
+    page_title = post.get("seo_title") or f'{post["title"]} | Georgia Marketing Agencies Blog'
+    social_title = post.get("seo_title") or post["title"]
+    mid_cta_html = post.get("mid_cta_html") or ""
+    mid_cta_after = post.get("mid_cta_after")
 
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{esc(post["title"])} | Georgia Marketing Agencies Blog</title>
+  <title>{esc(page_title)}</title>
   <meta name="description" content="{esc(post["description"])}" />
   <link rel="canonical" href="{url}" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
@@ -1133,14 +1139,14 @@ def blog_post_html(post):
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#1E3A8A" />
-  <meta property="og:title" content="{esc(post["title"])}" />
+  <meta property="og:title" content="{esc(social_title)}" />
   <meta property="og:description" content="{esc(post["description"])}" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="{url}" />
   <meta property="og:image" content="{SITE}/assets/og-image.png" />
   <meta property="og:site_name" content="Mindful Marketing Agency" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="{esc(post["title"])}" />
+  <meta name="twitter:title" content="{esc(social_title)}" />
   <meta name="twitter:description" content="{esc(post["description"])}" />
   <meta name="twitter:image" content="{SITE}/assets/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1166,7 +1172,7 @@ def blog_post_html(post):
       <div class="blog-body">
         {post["intro"]}
         {toc_html(post["sections"])}
-        {sections_html(post["sections"])}
+        {sections_html(post["sections"], mid_cta_html, mid_cta_after)}
       </div>
     </article>
 
