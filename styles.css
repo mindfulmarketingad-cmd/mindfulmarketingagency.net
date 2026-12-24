@@ -1029,7 +1029,15 @@ img, video { max-width: 100%; height: auto; }
   padding: 0;
   margin: .15rem 0 0;
   flex: 0 0 1.05rem;
+  border-radius: 4px;
+  -webkit-appearance: auto;
+  appearance: auto;
   accent-color: var(--blue);
+}
+.form-group input:disabled {
+  background: var(--paper);
+  color: var(--muted);
+  cursor: not-allowed;
 }
 @media (max-width: 640px) { .form-grid { grid-template-columns: minmax(0, 1fr); } }
 .footer-contact a, .footer-brand a { overflow-wrap: anywhere; }
