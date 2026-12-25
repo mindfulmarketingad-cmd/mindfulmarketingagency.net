@@ -317,7 +317,7 @@ FOOTER = '''  <footer class="site-footer">
         <a href="/cities/">Browse by City</a>
         <a href="/services/#directory">Browse by Category</a>
         <a href="/lists/">Top Agency Lists</a>
-        <a href="/submit/">Add your agency</a>
+        <a href="/submit/">Get Listed — $0.99/mo</a>
       </nav>
     </div>
     <div class="footer-bottom">
@@ -607,6 +607,13 @@ def listing_page_html(a):
       <h2>Frequently asked questions</h2>
       <div class="faq-list">{faq_html}</div>
     </section>
+    <section class="section">
+      <div class="claim-banner">
+        <h2>Don't see your agency listed?</h2>
+        <p>Get listed for <span class="listing-price">$0.99/mo (billed annually at $11.88/year)</span>. Live profile, city and category placement, and a backlink to your website. List multiple brands at checkout.</p>
+        <a class="btn btn-primary btn-lg" href="/submit/">Get Listed — $0.99/mo</a>
+      </div>
+    </section>
   </main>
 {FOOTER}
   <script src="/script.js"></script>
@@ -666,6 +673,13 @@ def write_city_shell(city_slug, city_name):
         <span class="result-count" data-result-count></span>
       </div>
       <div data-listings></div>
+    </section>
+    <section class="section">
+      <div class="claim-banner">
+        <h2>Run a marketing agency in {city_name}?</h2>
+        <p>Get listed for <span class="listing-price">$0.99/mo (billed annually at $11.88/year)</span>. Live profile, city and category placement, and a backlink to your website. List multiple brands at checkout.</p>
+        <a class="btn btn-primary btn-lg" href="/submit/">Get Listed — $0.99/mo</a>
+      </div>
     </section>
   </main>
 {FOOTER}

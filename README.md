@@ -1,7 +1,8 @@
 # Mindful Marketing Agency (mindfulmarketingagency.net)
 
 Atlanta digital marketing agency site (owned, drop-serviced packages) plus a
-free directory of Georgia marketing agencies.
+directory of Georgia marketing agencies. Browsing is free; agency listings are
+$0.99/mo billed annually at $11.88/year.
 
 ## SEO maintenance checklist
 
@@ -127,7 +128,7 @@ Maps exports.
 | `service-leads.js` | Form handler for the 3 owned-service pages — posts to the Supabase `leads` table. |
 | `lists/index.html` | Hub for programmatic "best of" lists, reads `data/lists.json`. |
 | `data/lists.json` | Source of truth for list articles (`[{slug, title, description}]`). Add an entry + create `lists/<slug>/index.html` to publish one. |
-| `submit/index.html` | "Add your agency" form — submits to Supabase for review. |
+| `submit/index.html` | "Get Listed" form — submits agency details to Supabase, then sends the agency to Stripe checkout ($0.99/mo billed annually at $11.88/year). |
 | `about/index.html` | About the directory. |
 | `assets/logo.svg`, `assets/favicon.svg` | Mindful Marketing Agency logo + icon (see checklist above). |
 
@@ -229,10 +230,16 @@ featured section and sort to the top of its city/service pages.
 
 ## "Add your agency" submissions (Supabase)
 
-The `/submit/` form currently posts to the existing Supabase `leads` table
-(service = "Directory Submission"), because `agency_submissions` was never
-created. To use a dedicated table instead, create it with the SQL below and
-point `submit/index.html` back at it:
+Directory listings are self-serve: **$0.99/mo billed annually at $11.88/year**.
+The live Stripe Payment Link is
+`https://buy.stripe.com/bJebJ26YacBa8QCcBUfrW1t` (quantity 1–10 so agencies can
+list multiple brands, plus an optional Agency Name & Website field).
+
+The `/submit/` form still posts agency details to the existing Supabase `leads`
+table (service = "Directory Submission"), because `agency_submissions` was never
+created. After a successful submit, the confirmation state shows a checkout
+button to that Payment Link. To use a dedicated table instead, create it with
+the SQL below and point `submit/index.html` back at it:
 
 ```sql
 create table if not exists agency_submissions (

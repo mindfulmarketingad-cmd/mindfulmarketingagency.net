@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Add Your Agency — Georgia Marketing Agencies</title>
-  <meta name="description" content="List your marketing agency in the Georgia Marketing Agencies directory — free to add your business." />
+  <title>Get Listed — $0.99/mo Directory Listing | Georgia Marketing Agencies</title>
+  <meta name="description" content="List your marketing agency in the Georgia directory for $0.99/mo (billed annually at $11.88/year). Live profile, city and category placement, and a backlink to your website." />
   <link rel="canonical" href="https://www.mindfulmarketingagency.net/submit/" />
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
@@ -12,8 +12,8 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#1E3A8A" />
-  <meta property="og:title" content="Add Your Agency — Georgia Marketing Agencies" />
-  <meta property="og:description" content="List your marketing agency in the Georgia Marketing Agencies directory — free to add your business." />
+  <meta property="og:title" content="Get Listed — $0.99/mo Directory Listing | Georgia Marketing Agencies" />
+  <meta property="og:description" content="List your marketing agency for $0.99/mo (billed annually at $11.88/year). Live profile, city and category placement, and a backlink." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.mindfulmarketingagency.net/submit/" />
   <meta property="og:site_name" content="Mindful Marketing Agency" />
@@ -21,7 +21,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=71fa636643" />
+  <link rel="stylesheet" href="/styles.css?v=c6e42af41d" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Offer",
+    "name": "Georgia Marketing Agencies directory listing",
+    "description": "Live directory profile, city and category placement, and a backlink to the agency website. $0.99/mo billed annually at $11.88/year.",
+    "price": "11.88",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.mindfulmarketingagency.net/submit/"
+  }
+  </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KGYWHMLPX0"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-KGYWHMLPX0");</script>
 <meta name="google-adsense-account" content="ca-pub-9332749804326149">
@@ -77,19 +89,37 @@
     <section class="page-hero">
       <div class="page-hero-inner">
         <p class="crumbs"><a href="/">Home</a> / Add Your Agency</p>
-        <p class="eyebrow">Free Listing</p>
-        <h1>Add your agency to the directory</h1>
+        <p class="eyebrow">Self-serve listing</p>
+        <h1>Get your agency listed for $0.99/mo</h1>
         <p class="lead">
-          List your marketing agency for free. Submissions are reviewed before going live —
-          we'll follow up if we need anything else.
+          $0.99/mo (billed annually at $11.88/year) covers a live directory profile, city and
+          category placement, and a backlink to your website. Submit your details, then complete
+          checkout. You can list multiple brands at once.
         </p>
       </div>
     </section>
 
     <section class="section" style="max-width:820px;">
+      <div class="listing-offer" id="pricing">
+        <p class="eyebrow">Directory listing</p>
+        <p class="price">$0.99/mo <span>(billed annually at $11.88/year)</span></p>
+        <p class="offer-lead">Self-serve checkout. Quantity 1–10 so you can list multiple brands in one payment.</p>
+        <ul>
+          <li>Live directory profile on MindfulMarketingAgency.net</li>
+          <li>City and category placement in the Georgia directory</li>
+          <li>Backlink to your agency website</li>
+          <li>Multiple listings via quantity at checkout</li>
+        </ul>
+        <div class="listing-offer-actions">
+          <a class="btn btn-primary btn-lg" href="#apply">Submit agency details</a>
+          <a class="btn btn-ghost btn-lg" href="https://buy.stripe.com/bJebJ26YacBa8QCcBUfrW1t" rel="noopener">Get Listed — $0.99/mo</a>
+        </div>
+        <p class="pay-note">Secure checkout by Stripe · billed annually</p>
+      </div>
+
       <div class="form-section" id="apply">
         <h2>Agency details</h2>
-        <p class="form-sub">Takes about five minutes.</p>
+        <p class="form-sub">Takes about five minutes. After you submit, complete checkout to publish the listing.</p>
 
         <form class="lead-form" id="submit-form">
           <div class="form-grid">
@@ -120,6 +150,13 @@
             <div class="form-group">
               <label for="address">Address</label>
               <input type="text" id="address" name="address" placeholder="Street, City, GA ZIP" />
+              <p class="form-hint">Leave blank if you don't want a street address published.</p>
+            </div>
+            <div class="form-group full">
+              <label class="form-check" for="hide_address">
+                <input type="checkbox" id="hide_address" name="hide_address" value="yes" />
+                Service-area business — don't publish a street address
+              </label>
             </div>
             <div class="form-group">
               <label for="contact_name">Your name <span class="req">*</span></label>
@@ -135,7 +172,7 @@
             </div>
           </div>
           <div class="form-submit">
-            <button type="submit" class="btn btn-primary btn-lg">Submit agency</button>
+            <button type="submit" class="btn btn-primary btn-lg">Submit agency details</button>
             <div class="form-error"></div>
           </div>
         </form>
@@ -143,7 +180,11 @@
         <div class="form-success">
           <span class="success-icon">✓</span>
           <h3>Thanks — we've got your submission.</h3>
-          <p>We review new listings before they go live. You'll hear from us if we need anything else.</p>
+          <p>Complete checkout to get listed for $0.99/mo (billed annually at $11.88/year). Choose quantity 1–10 if you're listing more than one brand.</p>
+          <div class="listing-checkout">
+            <a class="btn btn-primary btn-lg" data-directory-checkout href="https://buy.stripe.com/bJebJ26YacBa8QCcBUfrW1t" rel="noopener">Complete checkout — $0.99/mo</a>
+            <span class="pay-note">Secure checkout by Stripe · billed annually at $11.88/year</span>
+          </div>
         </div>
       </div>
     </section>
@@ -188,7 +229,7 @@
         <a href="/cities/">Browse by City</a>
         <a href="/services/#directory">Browse by Category</a>
         <a href="/lists/">Top Agency Lists</a>
-        <a href="/submit/">Add your agency</a>
+        <a href="/submit/">Get Listed — $0.99/mo</a>
       </nav>
     </div>
     <div class="footer-bottom">
@@ -225,6 +266,14 @@
       const submitBtn = form.querySelector('button[type="submit"]');
       const errorEl = form.querySelector('.form-error');
       const successEl = document.querySelector('.form-success');
+      const hideAddress = document.getElementById('hide_address');
+      const addressInput = document.getElementById('address');
+      const syncAddress = () => {
+        if (!hideAddress || !addressInput) return;
+        addressInput.disabled = hideAddress.checked;
+        if (hideAddress.checked) addressInput.value = '';
+      };
+      if (hideAddress) hideAddress.addEventListener('change', syncAddress);
 
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
@@ -232,24 +281,27 @@
         const fd = new FormData(form);
         // NOTE: the agency_submissions table was never created in Supabase, so
         // submissions go to the existing `leads` table (service = "Directory Submission").
+        const hideStreet = fd.get('hide_address') === 'yes';
         const details = [
           'Agency: ' + (fd.get('agency_name') || ''),
           'City: ' + (fd.get('city') || ''),
           'Category: ' + (fd.get('category') || ''),
-          'Address: ' + (fd.get('address') || ''),
+          'Address: ' + (hideStreet ? '(service-area — do not publish street address)' : (fd.get('address') || '')),
+          'Service-area / hide street address: ' + (hideStreet ? 'yes' : 'no'),
+          'Listing offer: $0.99/mo billed annually at $11.88/year',
           '',
           fd.get('description') || '',
         ].join('\n');
         const payload = {
           site: 'mindfulmarketingagency.net',
           service: 'Directory Submission',
-          tier: null,
+          tier: '$0.99/mo billed annually ($11.88/year)',
           name: fd.get('contact_name') || '',
           email: fd.get('contact_email') || '',
           phone: fd.get('phone') || '',
           website: fd.get('website') || null,
           description: details,
-          reason: 'Add agency to directory',
+          reason: 'Add agency to directory | self-serve listing $0.99/mo billed annually',
           created_at: new Date().toISOString(),
         };
         submitBtn.disabled = true;
@@ -267,14 +319,22 @@
           });
           if (!res.ok) throw new Error('Request failed: ' + res.status);
           form.style.display = 'none';
-          if (successEl) successEl.style.display = 'block';
+          if (successEl) {
+            successEl.style.display = 'block';
+            const checkout = successEl.querySelector('[data-directory-checkout]');
+            const email = (fd.get('contact_email') || '').trim();
+            if (checkout && email) {
+              checkout.href = 'https://buy.stripe.com/bJebJ26YacBa8QCcBUfrW1t?prefilled_email=' + encodeURIComponent(email);
+            }
+            successEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
         } catch (err) {
           if (errorEl) {
             errorEl.textContent = 'Something went wrong submitting your agency — please email David@mindfulmarketingagency.net directly.';
             errorEl.style.display = 'block';
           }
           submitBtn.disabled = false;
-          submitBtn.textContent = 'Submit agency';
+          submitBtn.textContent = 'Submit agency details';
         }
       });
     });
