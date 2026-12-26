@@ -117,19 +117,35 @@ ATLANTA_POSTS = [
     {
         "slug": "digital-marketing-atlanta-small-business-guide",
         "title": "Digital Marketing in Atlanta: A Practical Guide for Small Businesses",
+        "seo_title": "Atlanta Small Business Marketing Guide",
+        "h1": "Atlanta Small Business Marketing Guide",
         "category": "Atlanta",
         "read_minutes": 10,
         "date": "2026-11-01",
-        "description": "How Atlanta small businesses should approach digital marketing in 2026: local search, Google Business Profile, ads, social, and how to pick (or skip) an Atlanta digital marketing agency.",
+        "date_modified": "2026-12-26",
+        "extra_head": "<style>.blog-body a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}.blog-body .link-chips{padding-left:0;margin:0}</style>",
+        "description": "Atlanta small business marketing guide covering first steps, realistic budgets and timelines, and when to hire help for SEO, content, and local search.",
         "excerpt": "Atlanta is a metro of distinct neighborhoods and suburbs, and digital marketing works best when it respects that. Here's the order of operations we recommend for local businesses.",
+        "quick_summary": """
+          <aside class="callout" aria-label="Quick summary">
+            <p><strong>Quick summary.</strong> Most Atlanta small businesses should fix the Google Business Profile and website first. Paid ads can bring calls in days, profile work often shows in weeks, and SEO or content usually takes three to six months. Focused monthly help often starts in the low hundreds of dollars; multi-channel work costs more. Rankings and sales are not guaranteed.</p>
+            <ul class="link-chips" style="margin-top:.9rem;">
+              <li><a href="/digital-marketing/">Digital marketing consulting</a></li>
+              <li><a href="/seo/">SEO packages</a></li>
+              <li><a href="/content-marketing/">Content marketing services</a></li>
+              <li><a href="/monthly-plans/">Month-to-month plans</a></li>
+            </ul>
+          </aside>
+        """,
         "intro": """
           <p>Atlanta is not one market. A customer in Buckhead, a customer in Decatur, and a customer in Marietta
           search differently, drive differently, and see different businesses in Google's map results. That's
           why generic "digital marketing" advice often falls flat here: what works for a national ecommerce brand
           is rarely what fills the calendar of an Atlanta plumber, med spa, law office, or restaurant.</p>
-          <p>This guide lays out the order we'd tackle digital marketing in if we were starting from zero as an
-          Atlanta small business, what each channel is good (and bad) at, and how to decide whether to do it
-          yourself or hire an Atlanta digital marketing agency.</p>
+          <p>This Atlanta small business marketing guide lays out the order we'd tackle digital marketing in if we
+          were starting from zero, what each channel is good (and bad) at, and how to decide whether to do it
+          yourself or hire help. For hands-on work, see our
+          <a href="/digital-marketing/">digital marketing consulting services</a>.</p>
         """,
         "sections": [
             ("Why Atlanta Is a Different Kind of Market", """
@@ -170,7 +186,8 @@ ATLANTA_POSTS = [
             ("Step 3: Build Local SEO Signals", """
               <p>Local SEO is how you show up for "[service] near me" and "[service] Atlanta" without paying per
               click. The essentials are consistent business listings (citations), location-relevant content, and
-              locally relevant links. We break the Atlanta-specific version down in
+              locally relevant links. Start with our <a href="/seo/">SEO packages</a> if you want the technical
+              and on-page work scoped. We break the Atlanta-specific version down in
               <a href="/blog/local-seo-for-atlanta-small-businesses/">Local SEO for Atlanta Small Businesses</a>,
               and the statewide checklist in
               <a href="/blog/local-seo-checklist-for-georgia-small-businesses/">Local SEO Checklist for Georgia
@@ -182,7 +199,8 @@ ATLANTA_POSTS = [
               in DeKalb County?") can bring in qualified visitors for years. The key is writing for the questions
               your customers actually ask, not for keyword volume alone. See
               <a href="/blog/seo-content-marketing-for-atlanta-businesses/">SEO content marketing for Atlanta
-              businesses</a> for a simple system.</p>
+              businesses</a> for a simple system, or our
+              <a href="/content-marketing/">content marketing services</a> if you want the writing handled.</p>
             """),
             ("Step 5: Use Paid Ads to Fill Gaps, Not Fix Foundations", """
               <p>Paid search and social are the fastest levers, and also the easiest place to waste money.
@@ -216,8 +234,9 @@ ATLANTA_POSTS = [
               </ul>
               <p>You can browse and compare <a href="/atlanta/">Atlanta marketing agencies in our directory</a>,
               read <a href="/blog/how-to-choose-a-marketing-agency-in-georgia/">how to choose a marketing agency in
-              Georgia</a>, or see what <a href="/blog/how-much-does-digital-marketing-cost/">digital marketing
-              typically costs</a>.</p>
+              Georgia</a>, see what <a href="/blog/how-much-does-digital-marketing-cost/">digital marketing
+              typically costs</a>, or compare <a href="/monthly-plans/">month-to-month plans</a> if you want
+              ongoing help without a long contract.</p>
             """),
         ],
         "faqs": [

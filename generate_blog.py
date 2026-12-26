@@ -1085,24 +1085,38 @@ def faq_block(faqs):
     return f'<section class="section" style="max-width:820px;"><h2>Frequently asked questions</h2><div class="faq-list">{html}</div></section>', schema
 
 
+def post_seo_title(post):
+    """SERP title. Optional seo_title stays under ~60 chars; otherwise keep the legacy suffix."""
+    return post.get("seo_title") or f'{post["title"]} | Georgia Marketing Agencies Blog'
+
+
+def post_heading(post):
+    return post.get("h1") or post["title"]
+
+
 def blog_post_html(post):
     slug = post["slug"]
     url = f"{SITE}/blog/{slug}/"
     img_url = f"/assets/blog/{slug}.svg"
     faq_html, faq_schema = faq_block(post.get("faqs"))
+    seo_title = post_seo_title(post)
+    heading = post_heading(post)
+    date_modified = post.get("date_modified") or post.get("date")
+    quick_summary = post.get("quick_summary") or ""
+    extra_head = post.get("extra_head") or ""
 
     schemas = [
         {
             "@context": "https://schema.org",
             "@type": "Article",
-            "headline": post["title"],
+            "headline": heading,
             "description": post["description"],
             "image": f"{SITE}{img_url}",
             "author": {"@type": "Organization", "name": "Mindful Marketing Agency", "url": f"{SITE}/"},
             "publisher": {"@type": "Organization", "name": "Mindful Marketing Agency", "url": f"{SITE}/",
                           "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/icon-512.png"}},
             "mainEntityOfPage": url,
-            **({"datePublished": post["date"], "dateModified": post["date"]} if post.get("date") else {}),
+            **({"datePublished": post["date"], "dateModified": date_modified} if post.get("date") else {}),
         },
         {
             "@context": "https://schema.org",
@@ -1110,7 +1124,7 @@ def blog_post_html(post):
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
                 {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/blog/"},
-                {"@type": "ListItem", "position": 3, "name": post["title"], "item": url},
+                {"@type": "ListItem", "position": 3, "name": heading, "item": url},
             ],
         },
     ]
@@ -1125,7 +1139,7 @@ def blog_post_html(post):
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{esc(post["title"])} | Georgia Marketing Agencies Blog</title>
+  <title>{esc(seo_title)}</title>
   <meta name="description" content="{esc(post["description"])}" />
   <link rel="canonical" href="{url}" />
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
@@ -1133,20 +1147,24 @@ def blog_post_html(post):
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#1E3A8A" />
-  <meta property="og:title" content="{esc(post["title"])}" />
+  <meta property="og:title" content="{esc(seo_title)}" />
   <meta property="og:description" content="{esc(post["description"])}" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="{url}" />
   <meta property="og:image" content="{SITE}/assets/og-image.png" />
   <meta property="og:site_name" content="Mindful Marketing Agency" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="{esc(post["title"])}" />
+  <meta name="twitter:title" content="{esc(seo_title)}" />
   <meta name="twitter:description" content="{esc(post["description"])}" />
   <meta name="twitter:image" content="{SITE}/assets/og-image.png" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9332749804326149" crossorigin="anonymous"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KGYWHMLPX0"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-KGYWHMLPX0");</script>
+  <meta name="google-adsense-account" content="ca-pub-9332749804326149">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
+  {extra_head}
   {schema_html}
 </head>
 <body>
@@ -1155,15 +1173,16 @@ def blog_post_html(post):
     <article class="blog-article">
       <section class="page-hero">
         <div class="page-hero-inner">
-          <p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a> / {esc(post["title"])}</p>
+          <p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a> / {esc(heading)}</p>
           <p class="eyebrow">{esc(post["category"])} · {post["read_minutes"]} min read</p>
-          <h1>{esc(post["title"])}</h1>
+          <h1>{esc(heading)}</h1>
         </div>
       </section>
 
-      <img class="blog-featured-image" src="{img_url}" alt="{esc(post["title"])}" width="1200" height="630" />
+      <img class="blog-featured-image" src="{img_url}" alt="{esc(heading)}" width="1200" height="630" />
 
       <div class="blog-body">
+        {quick_summary}
         {post["intro"]}
         {toc_html(post["sections"])}
         {sections_html(post["sections"])}
