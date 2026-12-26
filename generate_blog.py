@@ -1103,6 +1103,7 @@ def blog_post_html(post):
     heading = post_heading(post)
     date_modified = post.get("date_modified") or post.get("date")
     quick_summary = post.get("quick_summary") or ""
+    extra_head = post.get("extra_head") or ""
 
     schemas = [
         {
@@ -1163,6 +1164,7 @@ def blog_post_html(post):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
+  {extra_head}
   {schema_html}
 </head>
 <body>

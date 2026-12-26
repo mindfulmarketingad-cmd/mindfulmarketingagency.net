@@ -123,11 +123,18 @@ ATLANTA_POSTS = [
         "read_minutes": 10,
         "date": "2026-11-01",
         "date_modified": "2026-12-26",
+        "extra_head": "<style>.blog-body a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}.blog-body .link-chips{padding-left:0;margin:0}</style>",
         "description": "Atlanta small business marketing guide covering first steps, realistic budgets and timelines, and when to hire help for SEO, content, and local search.",
         "excerpt": "Atlanta is a metro of distinct neighborhoods and suburbs, and digital marketing works best when it respects that. Here's the order of operations we recommend for local businesses.",
         "quick_summary": """
           <aside class="callout" aria-label="Quick summary">
-            <p><strong>Quick summary.</strong> Most Atlanta small businesses should fix the Google Business Profile and website first. Paid ads can bring calls in days, profile work often shows in weeks, and SEO or content usually takes three to six months. Focused monthly help often starts in the low hundreds of dollars; multi-channel work costs more. Rankings and sales are not guaranteed. Next: <a href="/digital-marketing/">digital marketing consulting</a>, <a href="/seo/">SEO packages</a>, <a href="/content-marketing/">content marketing services</a>, or <a href="/monthly-plans/">month-to-month plans</a>.</p>
+            <p><strong>Quick summary.</strong> Most Atlanta small businesses should fix the Google Business Profile and website first. Paid ads can bring calls in days, profile work often shows in weeks, and SEO or content usually takes three to six months. Focused monthly help often starts in the low hundreds of dollars; multi-channel work costs more. Rankings and sales are not guaranteed.</p>
+            <ul class="link-chips" style="margin-top:.9rem;">
+              <li><a href="/digital-marketing/">Digital marketing consulting</a></li>
+              <li><a href="/seo/">SEO packages</a></li>
+              <li><a href="/content-marketing/">Content marketing services</a></li>
+              <li><a href="/monthly-plans/">Month-to-month plans</a></li>
+            </ul>
           </aside>
         """,
         "intro": """
