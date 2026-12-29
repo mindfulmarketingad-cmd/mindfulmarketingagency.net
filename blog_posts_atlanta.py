@@ -122,7 +122,7 @@ ATLANTA_POSTS = [
         "category": "Atlanta",
         "read_minutes": 10,
         "date": "2026-11-01",
-        "date_modified": "2026-12-26",
+        "date_modified": "2026-12-29",
         "extra_head": "<style>.blog-body a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}.blog-body .link-chips{padding-left:0;margin:0}</style>",
         "description": "Atlanta small business marketing guide covering first steps, realistic budgets and timelines, and when to hire help for SEO, content, and local search.",
         "excerpt": "Atlanta is a metro of distinct neighborhoods and suburbs, and digital marketing works best when it respects that. Here's the order of operations we recommend for local businesses.",
@@ -161,6 +161,9 @@ ATLANTA_POSTS = [
                 beauty, and restaurants are crowded. You win by being more specific, more complete, and more
                 consistent than the businesses around you, not by shouting louder.</li>
               </ul>
+            """),
+            ("Local digital marketing for Atlanta small businesses", """
+              <p>Local digital marketing for Atlanta small businesses is the work of getting found by nearby customers: a complete <a href="/google-business-profile/">Google Business Profile</a>, a website that names the areas you serve, and pages that match neighborhood searches. It is slower than ads and more durable than a one-off campaign. If you want that work planned and handled, start with our <a href="/digital-marketing/">Atlanta digital marketing services</a>.</p>
             """),
             ("Step 1: Get Your Google Business Profile Right", """
               <p>For most Atlanta service businesses, the Google map results (the "local pack") drive more calls
