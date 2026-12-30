@@ -163,7 +163,7 @@ ATLANTA_POSTS = [
               </ul>
             """),
             ("Local digital marketing for Atlanta small businesses", """
-              <p>Local digital marketing for Atlanta small businesses is the work of getting found by nearby customers: a complete <a href="/google-business-profile/">Google Business Profile</a>, a website that names the areas you serve, and pages that match neighborhood searches. It is slower than ads and more durable than a one-off campaign. If you want that work planned and handled, start with our <a href="/digital-marketing/">Atlanta digital marketing services</a>.</p>
+              <p>Local digital marketing for Atlanta small businesses is the work of getting found by nearby customers: a complete <a href="/google-business-profile/">Google Business Profile</a>, a website that names the areas you serve, and pages that match neighborhood searches. It is slower than ads and more durable than a one-off campaign. If you want that work planned and handled, see our <a href="/local-digital-marketing/">local digital marketing services</a>.</p>
             """),
             ("Step 1: Get Your Google Business Profile Right", """
               <p>For most Atlanta service businesses, the Google map results (the "local pack") drive more calls
