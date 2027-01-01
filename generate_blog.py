@@ -1327,6 +1327,7 @@ RELATED_GUIDES = {
     "content-marketing": ["seo-content-marketing-for-atlanta-businesses", "digital-marketing-atlanta-small-business-guide"],
     "local-digital-marketing": ["digital-marketing-atlanta-small-business-guide", "local-seo-for-atlanta-small-businesses"],
     "digital-marketing-consulting": ["digital-marketing-atlanta-small-business-guide", "how-much-does-digital-marketing-cost", "atlanta-digital-marketing-agency-pricing"],
+    "full-service-digital-marketing": ["digital-marketing-atlanta-small-business-guide", "how-much-does-digital-marketing-cost", "atlanta-digital-marketing-agency-pricing"],
     "seo": ["local-seo-for-atlanta-small-businesses", "seo-content-marketing-for-atlanta-businesses", "local-seo-checklist-for-georgia-small-businesses"],
     "seo/local-citations": ["local-seo-for-atlanta-small-businesses", "what-are-local-seo-citations", "how-to-build-local-citations-the-right-way"],
     "monthly-plans": ["atlanta-digital-marketing-agency-pricing", "how-much-does-digital-marketing-cost"],
